@@ -1,0 +1,80 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #111111;
+  color: white;
+}
+.to-do-list{
+  font-family: 'Segoe UI', Arial, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1{
+  font-size: 3rem;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+button{
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* All buttons neutral gray */
+.add-button,
+.delete-button,
+.move-button{
+  background-color: #2d2d2d;
+  color: #ffffff;
+}
+
+.add-button:hover,
+.delete-button:hover,
+.move-button:hover{
+  background-color: #3f3f3f;
+}
+
+input[type="text"]{
+  font-size: 1.1rem;
+  padding: 10px;
+  border: 1px solid #444;
+  border-radius: 6px;
+  background-color: #1c1c1c;
+  color: #ffffff;
+  outline: none;
+}
+
+input[type="text"]:focus{
+  border-color: #888;
+}
+
+ol{
+  padding: 0;
+}
+
+li{
+  font-size: 1.2rem;
+  font-weight: 500;
+  padding: 15px;
+  background-color: #1c1c1c;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #2a2a2a;
+}
+
+.text{
+  flex: 1;
+}
+
+.delete-button, .move-button{
+  padding: 6px 10px;
+  font-size: 0.95rem;
+}
